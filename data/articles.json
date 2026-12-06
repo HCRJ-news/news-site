@@ -1,5 +1,41 @@
 [
  {
+  "title": "Montana jury finds Colstrip Public Schools liable for ignoring warning signs before teacher's assault, awards $5M",
+  "source": "News USA Today",
+  "url": "https://news-usa.today/montana-jury-awards-5-million-against-colstrip-schools-over-teacher-sexual-assault/",
+  "date": "2026-12-05",
+  "category": "school",
+  "institution": "Colstrip Public Schools",
+  "summary": "Jurors found the district failed to act on repeated warnings before a first-year teacher, since convicted and sentenced to 30 years, assaulted a 15-year-old student in 2023. The district argued earlier incidents did not form a recognizable pattern.",
+  "status": "verdict",
+  "location": "United States, Montana",
+  "added": "2026-12-06T02:34:16Z"
+ },
+ {
+  "title": "East Chicago, Indiana police officer charged with sexual battery of a woman at her home while on duty",
+  "source": "ABC7 Chicago",
+  "url": "https://abc7chicago.com/post/east-chicago-indiana-police-officer-alejandro-jara-charged-sexual-battery-woman-inside-home-duty-officials/20120111",
+  "date": "2026-12-05",
+  "category": "government",
+  "institution": "East Chicago Police Department",
+  "summary": "Indiana State Police say officer Alejandro Jara was on duty in April when he allegedly touched a woman inappropriately after coming to her door about a reported armed man. He turned himself in and posted bond; the investigation continues.",
+  "status": "charges",
+  "location": "United States, Indiana",
+  "added": "2026-12-06T02:34:16Z"
+ },
+ {
+  "title": "Lawrence, Kansas school district reaches second settlement in suits tied to alleged abuse at Prairie Park Elementary",
+  "source": "Lawrence Journal-World",
+  "url": "https://www2.ljworld.com/news/schools/2026/dec/04/lawrence-school-district-reaches-2nd-settlement-in-case-involving-alleged-student-sexual-abuse/",
+  "date": "2026-12-04",
+  "category": "school",
+  "institution": "Lawrence Public Schools (USD 497)",
+  "summary": "A judge approved an undisclosed settlement with a family alleging a student was abused in the district's care in 2025, the period when a former speech pathologist faced abuse charges. Other families' similar suits are pending.",
+  "status": "settlement",
+  "location": "United States, Kansas",
+  "added": "2026-12-06T02:34:16Z"
+ },
+ {
   "title": "Ex-Amador Valley High vice principal sues Pleasanton Unified, alleging principal's harassment and retaliation",
   "source": "Pleasanton Weekly",
   "url": "https://www.pleasantonweekly.com/news/2026/12/04/ex-amador-valley-vice-principal-sues-district-over-alleged-sexual-harassment/",
@@ -22,6 +58,19 @@
   "status": "lawsuit",
   "location": "United States, Indiana",
   "added": "2026-12-05T20:33:38Z"
+ },
+ {
+  "title": "Vatican abuse commission's report warns members of religious orders face abuse by superiors and a culture of silence",
+  "source": "The Salt Lake Tribune (New York Times)",
+  "url": "https://www.sltrib.com/religion/2026/12/05/vatican-report-warns-abuse/",
+  "date": "2026-12-03",
+  "category": "religious",
+  "institution": "Holy See (Vatican)",
+  "summary": "The Pontifical Commission for the Protection of Minors' third annual report, its first to examine religious orders, says vows of obedience and financial dependence leave nuns, friars and priests vulnerable to sexual and other abuse. It faults gaps in implementing church rules and in informing victims about outcomes.",
+  "status": "policy",
+  "location": "Vatican City, Vatican City",
+  "case": "catholic-church-global",
+  "added": "2026-12-06T02:34:16Z"
  },
  {
   "title": "Former Southeastern Baptist seminary board chair arrested on federal child sex charges in Charlotte",
@@ -70,6 +119,31 @@
   "status": "settlement",
   "location": "United States, Oregon",
   "added": "2026-12-05T20:33:38Z"
+ },
+ {
+  "title": "Congress sends second Epstein files bill to Trump after unanimous Senate vote and 419-4 House passage",
+  "source": "USA TODAY (via Yahoo News)",
+  "url": "https://www.yahoo.com/news/politics/articles/senate-unanimously-passes-second-epstein-170339207.html",
+  "date": "2026-12-02",
+  "category": "government",
+  "institution": "U.S. Congress",
+  "summary": "The bill would let survivors, prosecutors and members of Congress sue the Justice Department over records withheld, delayed or redacted under the first Epstein Files Transparency Act. It now awaits the president's signature or veto.",
+  "status": "legislation",
+  "location": "United States, District of Columbia",
+  "case": "epstein",
+  "added": "2026-12-06T02:34:16Z"
+ },
+ {
+  "title": "Family sues Floyd County Schools, alleging district handled ex-bus driver's grooming of a student internally",
+  "source": "WKYT",
+  "url": "https://www.wkyt.com/2026/12/02/students-sexual-assault-lawsuit-names-floyd-county-schools-former-bus-driver/",
+  "date": "2026-12-02",
+  "category": "school",
+  "institution": "Floyd County Schools",
+  "summary": "Parents of a middle schooler allege the Kentucky district and its leaders kept abuse allegations against a bus driver in-house before involving police and tried to conceal them; the driver was separately indicted. The district says it cannot comment on pending litigation.",
+  "status": "lawsuit",
+  "location": "United States, Kentucky",
+  "added": "2026-12-06T02:34:16Z"
  },
  {
   "title": "Lowndes County Schools Title IX suit over ex-coach's abuse of a student stayed as officials appeal",
