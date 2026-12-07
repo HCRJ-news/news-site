@@ -1,5 +1,17 @@
 [
  {
+  "title": "Vatican office for religious orders says it received 24,000 abuse case files in 2025",
+  "source": "The Philippine Star",
+  "url": "https://www.philstar.com/headlines/2026/12/06/2574944/vatican-gets-24000-abuse-complaints-year",
+  "date": "2026-12-06",
+  "category": "religious",
+  "institution": "Holy See (Vatican)",
+  "summary": "The secretary of the Dicastery for Institutes of Consecrated Life said about 24,000 abuse-related files reached the office in 2025 and called for clearer canon law on spiritual abuse and abuse of adults within religious communities.",
+  "status": "policy",
+  "location": "Vatican City, Vatican City",
+  "added": "2026-12-07T08:33:22Z"
+ },
+ {
   "title": "Baton Rouge diocese says removed Maronite priest returned without authorization as Vatican reviews bishop's handling",
   "source": "The Pillar",
   "url": "https://pillarcatholic.com/p/duca-accused-priest-in-direct-disobedience",
@@ -47,6 +59,18 @@
   "status": "charges",
   "location": "United States, Indiana",
   "added": "2026-12-06T02:34:16Z"
+ },
+ {
+  "title": "Dibrugarh diocese priest who led a Golaghat school arrested under POCSO; diocese relieves him of duties",
+  "source": "Hub News",
+  "url": "https://hubnetwork.in/three-minor-girls-two-years-of-alleged-abuse-dibrugarh-priest-arrested-diocese-acts",
+  "date": "2026-12-04",
+  "category": "religious",
+  "institution": "Diocese of Dibrugarh",
+  "summary": "Assam police arrested Fr Thomas Karikattil, a priest serving as a school principal, on child-protection charges over alleged misconduct toward three girls; the diocese temporarily removed him from all roles. The report says earlier complaints from a prior posting were dismissed by local church authorities.",
+  "status": "charges",
+  "location": "India, Assam",
+  "added": "2026-12-07T08:33:22Z"
  },
  {
   "title": "Los Angeles judge lets ex-patient's suit proceed claiming Kaiser kept assigning a doctor despite prior abuse complaints",
@@ -143,6 +167,18 @@
   "status": "lawsuit",
   "location": "United States, Indiana",
   "added": "2026-12-05T20:33:38Z"
+ },
+ {
+  "title": "Pentagon watchdog finds inconsistent chaperone and device rules leave military hospital patients exposed",
+  "source": "Navy Times",
+  "url": "https://www.navytimes.com/news/your-navy/2026/12/03/inconsistent-policies-leave-military-hospital-patients-vulnerable-to-secret-recording-ig-finds/",
+  "date": "2026-12-03",
+  "category": "government",
+  "institution": "U.S. Department of Defense",
+  "summary": "A DoD Inspector General review of eight military hospitals, requested by Congress after a Fort Hood OB-GYN was charged with secretly recording and abusing patients, found weak oversight of personal devices and uneven chaperone policies. The Defense Health Agency agreed to tighten the rules.",
+  "status": "investigation",
+  "location": "United States",
+  "added": "2026-12-07T08:33:22Z"
  },
  {
   "title": "German bishops' independent expert council finds only 13 of 27 dioceses have finished abuse-protection programs",
