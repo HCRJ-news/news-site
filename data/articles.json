@@ -1,5 +1,18 @@
 [
  {
+  "title": "Baton Rouge diocese says removed Maronite priest returned without authorization as Vatican reviews bishop's handling",
+  "source": "The Pillar",
+  "url": "https://pillarcatholic.com/p/duca-accused-priest-in-direct-disobedience",
+  "date": "2026-12-06",
+  "category": "religious",
+  "institution": "Diocese of Baton Rouge",
+  "summary": "The diocese said a priest stripped of faculties in February after an adult's misconduct report, which also alleged past abuse of minors, is in disobedience after coming back to the U.S. A Vos estis inquiry into Bishop Michael Duca's handling is under Vatican review; the priest denies the allegations.",
+  "status": "investigation",
+  "location": "United States, Louisiana",
+  "case": "catholic-church-us",
+  "added": "2026-12-07T02:38:54Z"
+ },
+ {
   "title": "Oconto Falls school board asks federal court to throw out remaining Title IX claims in staff misconduct suit",
   "source": "FOX 11 News",
   "url": "https://fox11online.com/news/local/judge-dismisses-most-claims-in-oconto-falls-school-sex-abuse-lawsuit",
@@ -132,6 +145,45 @@
   "added": "2026-12-05T20:33:38Z"
  },
  {
+  "title": "German bishops' independent expert council finds only 13 of 27 dioceses have finished abuse-protection programs",
+  "source": "EWTN News",
+  "url": "https://www.ewtnnews.com/world/europe/german-bishops-expert-panel-finds-gaps-in-abuse-protection",
+  "date": "2026-12-03",
+  "category": "religious",
+  "institution": "Catholic Church in Germany",
+  "summary": "The council's first annual report rated 11 of 26 safeguarding areas very problematic, noted that some independent contact persons lack file access and that 12 dioceses still have offenders in pastoral roles, and proposed an action plan with deadlines and sanctions.",
+  "status": "policy",
+  "location": "Germany",
+  "case": "catholic-church-global",
+  "added": "2026-12-07T02:38:54Z"
+ },
+ {
+  "title": "Court filings show Buffalo parishes contributing more than $70M to diocese's $327M abuse settlement",
+  "source": "WIVB News 4 (via BishopAccountability.org)",
+  "url": "https://www.bishop-accountability.org/2026/12/court-files-reveal-parish-contributions/",
+  "date": "2026-12-03",
+  "category": "religious",
+  "institution": "Diocese of Buffalo",
+  "summary": "Bankruptcy filings list each parish's share under a formula based on unrestricted assets, with the largest topping $6 million; Catholic Charities approved up to $2 million. Payments go into the survivors' trust after the bankruptcy concludes.",
+  "status": "settlement",
+  "location": "United States, New York",
+  "case": "catholic-church-us",
+  "added": "2026-12-07T02:38:54Z"
+ },
+ {
+  "title": "New accuser alleges 1970s abuse by late Rev. George Clements, presses Chicago archdiocese to investigate",
+  "source": "Chicago Sun-Times (via BishopAccountability.org)",
+  "url": "https://www.bishop-accountability.org/2026/12/another-victim-alleges-sexual-abuse-by-late-rev-george-clements-demands-archdiocese-investigation/",
+  "date": "2026-12-03",
+  "category": "religious",
+  "institution": "Archdiocese of Chicago",
+  "summary": "A man alleges Clements, who died in 2019, and another priest abused him as a young child at Holy Angels Church, and asks the archdiocese to add Clements to its list of credibly accused clergy. The archdiocese settled a claim involving Clements in 2022; it did not immediately comment.",
+  "status": "allegation",
+  "location": "United States, Illinois",
+  "case": "catholic-church-us",
+  "added": "2026-12-07T02:38:54Z"
+ },
+ {
   "title": "St. Louis County police officer charged, accused of offering a woman police protection in exchange for sex",
   "source": "First Alert 4 (KMOV)",
   "url": "https://firstalert4.com/2026/12/03/st-louis-county-officer-faces-corruption-charge-accused-exchanging-police-protection-sex",
@@ -251,6 +303,18 @@
   "status": "settlement",
   "location": "United States, Oregon",
   "added": "2026-12-05T20:33:38Z"
+ },
+ {
+  "title": "Irish High Court lets 642 current and former Christian Brothers be named as co-defendants in abuse suits",
+  "source": "Irish Examiner",
+  "url": "https://www.irishexaminer.com/news/courtandcrime/arid-41945508.html",
+  "date": "2026-12-02",
+  "category": "religious",
+  "institution": "Christian Brothers",
+  "summary": "Because the order's provincial leader has declined to act as a nominee defendant, a judge allowed 12 claimants alleging abuse in 1969-1975 to name hundreds of members individually for alleged breach of duty. The members themselves are not accused of abuse.",
+  "status": "lawsuit",
+  "location": "Ireland",
+  "added": "2026-12-07T02:38:54Z"
  },
  {
   "title": "Former student sues Truett McConnell University and its president, alleging leaders ignored a VP's abuse",
