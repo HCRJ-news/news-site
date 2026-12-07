@@ -1,5 +1,17 @@
 [
  {
+  "title": "Lawyers for six Obuasi SHTS students notify Ghana's Attorney-General of plan to sue the State over education service failures",
+  "source": "The Herald Ghana",
+  "url": "https://theheraldghana.com/six-obuasi-shts-sexual-assault-victims-prepare-to-sue-state-over-alleged-ges-failures/",
+  "date": "2026-12-07",
+  "category": "school",
+  "institution": "Obuasi Senior High Technical School",
+  "summary": "A legal team for six students and their families says Ghana Education Service officials did not act promptly on abuse allegations against the school's headmaster, and has served notice of intent to sue the State. It has also asked the Kumasi High Court to let the students bring claims against the headmaster under pseudonyms.",
+  "status": "lawsuit",
+  "location": "Ghana, Ashanti",
+  "added": "2026-12-07T20:33:35Z"
+ },
+ {
   "title": "Lawton pastor now faces 103 child sex abuse counts as prosecutors add 88 charges; church security guard also charged",
   "source": "KFOR (via Yahoo News)",
   "url": "https://yahoo.com/news/us/articles/lawton-pastor-faces-dozens-more-045746253.html",
@@ -10,6 +22,19 @@
   "status": "charges",
   "location": "United States, Oklahoma",
   "added": "2026-12-07T14:34:11Z"
+ },
+ {
+  "title": "Mangaluru court denies bail to Catholic priest in second child-protection case",
+  "source": "The News Minute",
+  "url": "https://www.thenewsminute.com/karnataka/bail-denied-to-mangaluru-catholic-priest-cyprian-pinto-in-second-pocso-case",
+  "date": "2026-12-06",
+  "category": "religious",
+  "institution": "Diocese of Mangalore",
+  "summary": "A POCSO fast-track court in Mangaluru rejected bail for Fr Cyprian Pinto in the second case filed against him under the child-protection law. He remains on conditional bail in the earlier October case; the allegations have not been proven in court.",
+  "status": "charges",
+  "location": "India, Karnataka",
+  "case": "catholic-church-global",
+  "added": "2026-12-07T20:33:35Z"
  },
  {
   "title": "Former Albertville High School teacher charged with soliciting a student online; district says it alerted police",
@@ -83,6 +108,18 @@
   "status": "charges",
   "location": "United States, Indiana",
   "added": "2026-12-06T02:34:16Z"
+ },
+ {
+  "title": "Former Velma, Oklahoma police officer charged with rape, accused of assaulting a woman while on duty",
+  "source": "KSWO",
+  "url": "https://kswo.com/2026/12/04/velma-officer-accused-raping-woman-while-duty",
+  "date": "2026-12-04",
+  "category": "government",
+  "institution": "Velma Police Department",
+  "summary": "Christopher Hathorn, a former Velma officer, faces first-degree rape and neglect-of-duty counts after a woman reported unwanted advances and an assault in his patrol car in October. Investigators cite patrol location data; the charges are unproven.",
+  "status": "charges",
+  "location": "United States, Oklahoma",
+  "added": "2026-12-07T20:33:35Z"
  },
  {
   "title": "Dibrugarh diocese priest who led a Golaghat school arrested under POCSO; diocese relieves him of duties",
@@ -191,6 +228,32 @@
   "status": "lawsuit",
   "location": "United States, Indiana",
   "added": "2026-12-05T20:33:38Z"
+ },
+ {
+  "title": "Bankruptcy judge approves $68.3M settlement between Franciscan Friars of California and about 100 abuse survivors",
+  "source": "National Catholic Register (CNA)",
+  "url": "https://ncregister.com/cna/california-friars-reach-68-million-settlement-in-sexual-abuse-bankruptcy-proceedings",
+  "date": "2026-12-03",
+  "category": "religious",
+  "institution": "Franciscan Friars of California",
+  "summary": "A federal bankruptcy judge approved a jointly proposed plan funded mostly by insurers, with the friars and affiliated groups also contributing, to resolve claims filed during California's 2020-2022 lookback window. Some claims date back decades.",
+  "status": "settlement",
+  "location": "United States, California",
+  "case": "catholic-church-us",
+  "added": "2026-12-07T20:33:35Z"
+ },
+ {
+  "title": "Judge approves Epstein estate's $35M class settlement over claims his lawyer and accountant aided trafficking",
+  "source": "iHeartRadio",
+  "url": "https://iheart.com/content/2026-12-03-judge-approves-35m-epstein-settlement-with-victims",
+  "date": "2026-12-03",
+  "category": "company",
+  "institution": "Epstein estate",
+  "summary": "A Manhattan federal judge gave final approval to the deal resolving a 2024 class action alleging executors Darren Indyke and Richard Kahn helped set up companies and accounts used in Epstein's trafficking. Both deny the allegations.",
+  "status": "settlement",
+  "location": "United States, New York",
+  "case": "epstein",
+  "added": "2026-12-07T20:33:35Z"
  },
  {
   "title": "University of The Bahamas opens formal review after student alleges lecturer assaulted her in his office",
