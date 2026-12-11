@@ -1,5 +1,29 @@
 [
  {
+  "title": "Former Victoria Police officer charged with rapes and indecent assaults dating to his 1990s service in Sale",
+  "source": "ABC News (Australia)",
+  "url": "https://www.abc.net.au/news/2026-12-11/ex-sale-police-officer-charged-with-historic-offences/107317568",
+  "date": "2026-12-11",
+  "category": "government",
+  "institution": "Victoria Police",
+  "summary": "A 67-year-old former officer faces 12 historical charges, including rape and an indecent act with a child, most allegedly committed in Sale between 1994 and 1996 while he was a serving (off-duty) officer. Police say he resigned in 1998 while under criminal investigation; he is due in court in January.",
+  "status": "charges",
+  "location": "Australia, Victoria",
+  "added": "2026-12-11T14:33:41Z"
+ },
+ {
+  "title": "Former Georgia juvenile-division prosecutor arrested by GBI on child exploitation charge, fired by DA's office",
+  "source": "AllOnGeorgia",
+  "url": "https://allongeorgia.com/chattooga-local-news/gbi-arrests-former-georgia-assistant-district-attorney-in-child-exploitation-investigation",
+  "date": "2026-12-11",
+  "category": "government",
+  "institution": "Ocmulgee Judicial Circuit District Attorney's Office",
+  "summary": "The Georgia Bureau of Investigation arrested a former assistant district attorney who worked in the circuit's juvenile division, charging him with one count under the state's computer child exploitation law after a tip to the national CyberTipline. The DA's office terminated him; the case is a pending charge.",
+  "status": "charges",
+  "location": "United States, Georgia",
+  "added": "2026-12-11T14:33:41Z"
+ },
+ {
   "title": "Kentucky pays $150,000 to settle suit by nurses who raised abuse concerns at Campbell County juvenile center",
   "source": "Cincinnati Enquirer (via Yahoo News)",
   "url": "https://www.yahoo.com/news/us/articles/kentucky-settles-nurses-juvenile-detention-050543683.html",
@@ -22,6 +46,18 @@
   "status": "charges",
   "location": "Malaysia, Perak",
   "added": "2026-12-11T08:33:19Z"
+ },
+ {
+  "title": "Suit accuses historic Baltimore church of ignoring warning signs of abuse by its late senior pastor in the 1980s",
+  "source": "The Roys Report",
+  "url": "https://roysreport.com/historic-baltimore-church-sued-for-allegedly-enabling-child-sexual-abuse/",
+  "date": "2026-12-10",
+  "category": "religious",
+  "institution": "Leadenhall Baptist Church",
+  "summary": "A former member who was a child at the time sued Leadenhall Baptist Church under Maryland's Child Victims Act, alleging its longtime senior pastor, who died in 2006, abused her from 1984 to 1988 and that staff and volunteers missed warning signs. The suit claims negligence and negligent supervision; the allegations are unproven and the church did not immediately comment.",
+  "status": "lawsuit",
+  "location": "United States, Maryland",
+  "added": "2026-12-11T14:33:41Z"
  },
  {
   "title": "FBI seeks more possible victims after former Mobile County constable charged with rape and sexual abuse",
@@ -228,6 +264,18 @@
   "status": "verdict",
   "location": "United States, Montana",
   "added": "2026-12-10T08:39:58Z"
+ },
+ {
+  "title": "Florida Panhandle teen sues Roblox and Discord, alleging the platforms let a predator groom her for years",
+  "source": "Mid Bay News",
+  "url": "https://midbaynews.com/post/okaloosa-teen-files-landmark-lawsuit-against-roblox-discord",
+  "date": "2026-12-09",
+  "category": "company",
+  "institution": "Roblox",
+  "summary": "A now-adult Okaloosa County plaintiff alleges she was groomed and sexually exploited starting in childhood by someone who met her on Roblox and moved contact to Discord. The suit argues the companies' designs allowed adult access to children and relied on self-reported ages; the claims have not been tested in court.",
+  "status": "lawsuit",
+  "location": "United States, Florida",
+  "added": "2026-12-11T14:33:41Z"
  },
  {
   "title": "Tennessee bill filed to let students sue school districts that were grossly negligent about sexual abuse",
