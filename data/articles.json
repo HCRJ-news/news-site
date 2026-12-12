@@ -1,5 +1,55 @@
 [
  {
+  "title": "Former Taichung elementary school baseball coach given a further 30-year sentence for abusing young boys",
+  "source": "Focus Taiwan (CNA)",
+  "url": "https://focustaiwan.tw/society/202612120006",
+  "date": "2026-12-12",
+  "category": "school",
+  "institution": "Taichung elementary school (Taiwan)",
+  "summary": "Taichung District Court convicted a former elementary school baseball coach on 19 counts of sexually assaulting more than 10 boys and imposed the maximum 30-year aggregate term. It is his third sentencing in related cases; the ruling can be appealed.",
+  "status": "conviction",
+  "location": "Taiwan, Taichung",
+  "added": "2026-12-12T14:38:51Z"
+ },
+ {
+  "title": "Sicilian bishop acquitted of lying and withholding information about a priest convicted of abusing minors",
+  "source": "Reuters (via WIFC)",
+  "url": "https://wifc.com/2026/12/11/italian-bishop-cleared-of-sex-abuse-cover-up-charges-in-landmark-trial/",
+  "date": "2026-12-11",
+  "category": "religious",
+  "institution": "Diocese of Piazza Armerina",
+  "summary": "A judge in Enna found Bishop Rosario Gisana and the head of his diocesan tribunal not guilty of lying under oath and withholding information about a diocesan priest later convicted of assaulting minors. Prosecutors had sought two-year sentences and may appeal.",
+  "status": "verdict",
+  "location": "Italy, Sicily",
+  "case": "catholic-church-global",
+  "added": "2026-12-12T14:38:51Z"
+ },
+ {
+  "title": "FBI emails show Justice Department dropped a planned link to more Epstein records after White House edits",
+  "source": "Business Times",
+  "url": "https://www.btimesonline.com/articles/178681/20261211/trump-doj-dropped-epstein-documents-link-after-white-house-edits-saying-disclosure-was-not-necessary.htm",
+  "date": "2026-12-11",
+  "category": "government",
+  "institution": "U.S. Department of Justice",
+  "summary": "FBI emails obtained by the Daily Beast through a records request show a proposed link to further Epstein documents was removed from the DOJ-FBI July 2025 announcement after White House officials suggested edits. The emails do not show who directed the change, and the department did not comment.",
+  "status": "investigation",
+  "location": "United States, District of Columbia",
+  "case": "epstein",
+  "added": "2026-12-12T14:38:51Z"
+ },
+ {
+  "title": "Belmont, Massachusetts middle school teacher charged federally with receiving child sexual abuse material",
+  "source": "MassLive (via Yahoo News)",
+  "url": "https://www.yahoo.com/news/us/articles/belmont-teacher-arrested-child-sex-132847440.html",
+  "date": "2026-12-11",
+  "category": "school",
+  "institution": "Belmont Public Schools",
+  "summary": "Leon Dyer, a Belmont Middle School teacher who also worked as a counselor at a Middleborough summer camp, was arrested on a federal charge of receiving child sexual abuse material. The charge is an allegation; reporting did not say any students were involved.",
+  "status": "charges",
+  "location": "United States, Massachusetts",
+  "added": "2026-12-12T14:38:51Z"
+ },
+ {
   "title": "Albemarle County elementary teacher arrested on child sexual battery charge; former district reviews his tenure",
   "source": "29 News (WVIR)",
   "url": "https://www.29news.com/2026/12/11/albemarle-teacher-arrested-sexual-battery-previously-employed-charlottesville-city-schools/",
@@ -119,6 +169,18 @@
   "status": "charges",
   "location": "Malaysia, Perak",
   "added": "2026-12-11T08:33:19Z"
+ },
+ {
+  "title": "Lawyers in WOUB sexual harassment suit against Ohio University move to submit a settlement request",
+  "source": "The Post (Athens)",
+  "url": "https://www.thepostathens.com/article/2026/12/ohio-university-sexual-harassment-lawsuit-settlement-woub-mark-brewer",
+  "date": "2026-12-10",
+  "category": "school",
+  "institution": "Ohio University",
+  "summary": "Attorneys for a WOUB public media employee who alleges the station's former general manager harassed her, and that the university was slow to respond, said they plan to file a settlement request in federal court. The university has denied liability and no terms have been reported.",
+  "status": "lawsuit",
+  "location": "United States, Ohio",
+  "added": "2026-12-12T14:38:51Z"
  },
  {
   "title": "Jeffco school board commits to all recommendations from outside audit of staff sexual misconduct handling",
