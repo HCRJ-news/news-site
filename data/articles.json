@@ -1,5 +1,17 @@
 [
  {
+  "title": "Newly elected Victorian Liberal MP denies allegation he groomed a teenager while leading a youth group",
+  "source": "ABC News (Australia)",
+  "url": "https://www.abc.net.au/news/2026-12-18/new-victorian-coalition-mp-accused-of-grooming-teenager/107515956",
+  "date": "2026-12-18",
+  "category": "government",
+  "institution": "Parliament of Victoria",
+  "summary": "A complaint to Victoria Police alleges a newly elected Liberal MP attempted to groom a teenage member of a youth organisation he led more than 15 years ago; the MP denies it and police say inquiries are at an early stage.",
+  "status": "allegation",
+  "location": "Australia, Victoria",
+  "added": "2026-12-18T14:33:56Z"
+ },
+ {
   "title": "18 families sue UC Regents, alleging UCLA knew of preschool teacher's misconduct years before his conviction",
   "source": "ABC7 Los Angeles",
   "url": "https://abc7.com/story/18-families-file-lawsuit-alleging-ucla-knew-former-preschool-teacher-was-predator-years-before-conviction/20173014/",
@@ -22,6 +34,42 @@
   "status": "charges",
   "location": "Australia, Queensland",
   "added": "2026-12-18T08:33:22Z"
+ },
+ {
+  "title": "Cornell places student on emergency suspension as police investigate Keeton House sexual assault report",
+  "source": "The Cornell Daily Sun",
+  "url": "https://www.cornellsun.com/article/2026/12/cornell-investigates-two-reported-sexual-assaults-bans-student-involved-from-campus",
+  "date": "2026-12-17",
+  "category": "school",
+  "institution": "Cornell University",
+  "summary": "Cornell suspended a student and barred him from university property after a reported Dec. 8 assault in an upperclass residence hall, which campus police are investigating; the university said the case closely resembles a second report made to Ithaca police.",
+  "status": "investigation",
+  "location": "United States, New York",
+  "added": "2026-12-18T14:33:56Z"
+ },
+ {
+  "title": "Former St. Clair High JROTC instructor in Missouri charged with possessing child sexual abuse material",
+  "source": "KSDK (via Yahoo News)",
+  "url": "https://www.yahoo.com/news/us/articles/former-st-clair-high-school-224831018.html",
+  "date": "2026-12-17",
+  "category": "school",
+  "institution": "St. Clair R-XIII School District",
+  "summary": "Glenn Harrison, who taught in St. Clair High School's Air Force JROTC program, faces four possession counts after a Missouri State Highway Patrol investigation; the district says he no longer works there and no students appear to have been harmed, while a separate investigation continues.",
+  "status": "charges",
+  "location": "United States, Missouri",
+  "added": "2026-12-18T14:33:56Z"
+ },
+ {
+  "title": "Epstein survivor sues Justice Department to force release of records withheld under the Transparency Act",
+  "source": "Democracy Defenders Fund",
+  "url": "https://democracydefendersfund.org/news/epstein-survivor-sues-justice-department-to-compel-release-of-withheld-records",
+  "date": "2026-12-17",
+  "category": "government",
+  "institution": "U.S. Department of Justice",
+  "summary": "A survivor of Jeffrey Epstein's abuse filed suit in federal court in Washington, D.C., alleging the department has not complied with the Epstein Files Transparency Act and asking a judge to order the remaining records released.",
+  "status": "lawsuit",
+  "location": "United States, District of Columbia",
+  "added": "2026-12-18T14:33:56Z"
  },
  {
   "title": "Supreme Court of Canada refuses St. John's archdiocese appeal to make insurer pay Mount Cashel-era abuse claims",
