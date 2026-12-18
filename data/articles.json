@@ -1,5 +1,30 @@
 [
  {
+  "title": "Michigan AG's final Archdiocese of Detroit report lists 156 clergy accused of abuse since 1950",
+  "source": "WILX",
+  "url": "https://www.wilx.com/2026/12/18/ag-nessel-releases-report-clergy-abuse-archdiocese-detroit/",
+  "date": "2026-12-18",
+  "category": "religious",
+  "institution": "Archdiocese of Detroit",
+  "summary": "Attorney General Dana Nessel's closing report on the Archdiocese of Detroit names 156 priests, deacons and others accused of abuse dating to 1950, noting that inclusion is not proof of a crime; four priests were prosecuted, while many other cases were barred by time limits or deaths. Archbishop Edward Weisenburger apologized to survivors.",
+  "status": "investigation",
+  "location": "United States, Michigan",
+  "case": "catholic-church-us",
+  "added": "2026-12-18T20:34:01Z"
+ },
+ {
+  "title": "Former Methodist Conference president Steven Wild jailed for four years for sexual assaults on five women",
+  "source": "Cornish & Devon Post",
+  "url": "https://www.thepost.uk.com/news/courts/former-methodist-leader-dubbed-a-god-like-celebrity-sentenced-to-four-years-in-prison-982031",
+  "date": "2026-12-18",
+  "category": "religious",
+  "institution": "Methodist Church in Britain",
+  "summary": "Truro Crown Court sentenced former Methodist Conference president Steven Wild to four years for 11 sexual and indecent assaults on five women. A victim impact statement accused the church of protecting him.",
+  "status": "conviction",
+  "location": "United Kingdom, England",
+  "added": "2026-12-18T20:34:01Z"
+ },
+ {
   "title": "Newly elected Victorian Liberal MP denies allegation he groomed a teenager while leading a youth group",
   "source": "ABC News (Australia)",
   "url": "https://www.abc.net.au/news/2026-12-18/new-victorian-coalition-mp-accused-of-grooming-teenager/107515956",
@@ -34,6 +59,30 @@
   "status": "charges",
   "location": "Australia, Queensland",
   "added": "2026-12-18T08:33:22Z"
+ },
+ {
+  "title": "Federal grand jury indicts Roosevelt High School teacher in Honolulu child-enticement sting",
+  "source": "Hawaii News Now",
+  "url": "https://www.hawaiinewsnow.com/2026/12/17/roosevelt-high-school-teacher-indicted-for-attempted-enticement-child/",
+  "date": "2026-12-17",
+  "category": "school",
+  "institution": "Hawaii State Department of Education",
+  "summary": "A Roosevelt High School teacher, Brian Look Tong, was indicted on a federal attempted child enticement charge after police say he arranged to meet an undercover officer posing as a 14-year-old. He faces a 10-year mandatory minimum if convicted and is presumed innocent.",
+  "status": "charges",
+  "location": "United States, Hawaii",
+  "added": "2026-12-18T20:34:01Z"
+ },
+ {
+  "title": "Former Taylor High School basketball coach in Indiana sentenced to three years for soliciting a student",
+  "source": "Yahoo News",
+  "url": "https://www.yahoo.com/news/us/articles/former-taylor-h-basketball-coach-162410070.html",
+  "date": "2026-12-17",
+  "category": "school",
+  "institution": "Taylor Community School Corporation",
+  "summary": "Randy Scott Sullivan, a former Taylor High School coach and groundskeeper, received three years in prison plus probation after pleading guilty to child solicitation and dissemination of harmful matter. The district had fired him and barred him from school property after his 2024 arrest.",
+  "status": "conviction",
+  "location": "United States, Indiana",
+  "added": "2026-12-18T20:34:01Z"
  },
  {
   "title": "Cornell places student on emergency suspension as police investigate Keeton House sexual assault report",
@@ -255,6 +304,18 @@
   "status": "policy",
   "location": "Australia",
   "added": "2026-12-17T08:33:14Z"
+ },
+ {
+  "title": "Former Findlay High School volunteer gymnastics coach indicted on 31 child exploitation-related counts",
+  "source": "Cleveland 19 News",
+  "url": "https://www.cleveland19.com/2026/12/16/former-volunteer-high-school-coach-accused-dozens-sex-crimes-against-minors/",
+  "date": "2026-12-16",
+  "category": "school",
+  "institution": "Findlay City Schools",
+  "summary": "Joseph Dunn, a former volunteer coach for the Findlay High School gymnastics team, was indicted on 31 charges including pandering sexually oriented material involving a minor. The district says it removed his volunteer access after police contacted it in November.",
+  "status": "charges",
+  "location": "United States, Ohio",
+  "added": "2026-12-18T20:34:01Z"
  },
  {
   "title": "Tioga Central High School teacher in New York charged with possessing child sexual abuse material",
