@@ -1,5 +1,42 @@
 [
  {
+  "title": "Congress overrides Trump's veto, enacting second Epstein files law with enforcement powers",
+  "source": "Forbes",
+  "url": "https://www.forbes.com/sites/alisondurkee/2026/12/17/epstein-files-bill-will-become-law-as-senate-overrides-trumps-veto/",
+  "date": "2026-12-17",
+  "category": "government",
+  "institution": "U.S. Congress",
+  "summary": "The House voted 415-5 and the Senate followed to override the president's veto of a bill letting survivors, states and lawmakers sue the Justice Department over withheld or redacted Epstein records. It also gives survivors and state prosecutors access to unredacted files relevant to their cases.",
+  "status": "legislation",
+  "location": "United States, District of Columbia",
+  "case": "epstein",
+  "added": "2026-12-18T02:33:56Z"
+ },
+ {
+  "title": "Woman alleges late Archdiocese of Boston monsignor abused her at a Dorchester parish in the 1970s",
+  "source": "Dorchester Reporter",
+  "url": "https://dotnews.com/2026/12/17/woman-now-77-alleges-years-of-sexual-abuse-in-1970s-by-late-dorchester-priest-a-prominent-leader-in-the-haitian-community",
+  "date": "2026-12-17",
+  "category": "religious",
+  "institution": "Archdiocese of Boston",
+  "summary": "At a press conference with attorney Mitchell Garabedian, a woman alleged years of abuse in the 1970s by Msgr. Léandre Jeannot, a Haitian community leader who served at St. Leo's in Dorchester and died in 2001. The archdiocese interviewed her in May but has not said whether it found the claims substantiated and declined to comment.",
+  "status": "allegation",
+  "location": "United States, Massachusetts",
+  "added": "2026-12-18T02:33:56Z"
+ },
+ {
+  "title": "Seguin ISD elementary PE teacher arrested on child sexual abuse material possession charge",
+  "source": "Seguin Today",
+  "url": "https://seguintoday.com/2026/12/17/sisd-teacher-arrested-following-investigation/",
+  "date": "2026-12-17",
+  "category": "school",
+  "institution": "Seguin ISD",
+  "summary": "A physical education teacher at Rodriguez Elementary School in Seguin, Texas, was arrested at his home and charged with possession of child sexual abuse material, a second-degree felony. Investigators said they had no evidence that students at the school were victims and the investigation continues.",
+  "status": "charges",
+  "location": "United States, Texas",
+  "added": "2026-12-18T02:33:56Z"
+ },
+ {
   "title": "Retired Cork teacher and ex-hurling referee convicted on 62 counts of sexually assaulting three schoolboys",
   "source": "The Irish Times",
   "url": "https://www.irishtimes.com/crime-law/courts/2026/12/17/former-teacher-and-gaa-referee-convicted-of-sexually-assaulting-three-schoolboys/",
@@ -289,6 +326,30 @@
   "status": "conviction",
   "location": "United Kingdom, Scotland",
   "added": "2026-12-16T14:34:17Z"
+ },
+ {
+  "title": "Australian Christian Brothers survivors' claims frozen while court weighs scheme shifting liability to schools body",
+  "source": "ABC News (Australia)",
+  "url": "https://www.abc.net.au/news/2026-12-15/nsw-christian-brothers-abuse-survivors-compensation-limbo/107494000",
+  "date": "2026-12-15",
+  "category": "religious",
+  "institution": "Christian Brothers",
+  "summary": "A NSW Supreme Court moratorium has paused all compensation claims against the Christian Brothers after the order said it was running out of money; survivors' lawyers point to over $500 million in assets moved to Edmund Rice Education Australia. A revised scheme making EREA's trustees liable for historical claims goes to a survivor vote in February 2027.",
+  "status": "lawsuit",
+  "location": "Australia, New South Wales",
+  "added": "2026-12-18T02:33:56Z"
+ },
+ {
+  "title": "Rhode Island judge weighs sending Diocese of Providence challenge to abuse claim-revival law to state Supreme Court",
+  "source": "Providence Journal (via BishopAccountability.org)",
+  "url": "https://www.bishop-accountability.org/2026/12/hundreds-of-ri-clergy-abuse-lawsuits-hinge-on-one-legal-question/",
+  "date": "2026-12-15",
+  "category": "religious",
+  "institution": "Diocese of Providence",
+  "summary": "Superior Court Judge Richard Licht heard arguments on whether to certify to the state Supreme Court the diocese's claim that the 2026 revival window for time-barred abuse suits is unconstitutional. The attorney general calls certification premature, while victims' lawyers ask the high court to uphold the law covering hundreds of pending cases.",
+  "status": "lawsuit",
+  "location": "United States, Rhode Island",
+  "added": "2026-12-18T02:33:56Z"
  },
  {
   "title": "Ex-JPMorgan financial adviser sues bank alleging sexual harassment, pay bias and retaliatory firing",
