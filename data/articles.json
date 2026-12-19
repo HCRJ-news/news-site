@@ -1,5 +1,42 @@
 [
  {
+  "title": "Oklahoma attorney general sues Justice Department to force release of withheld Epstein records",
+  "source": "Oklahoma Office of the Attorney General",
+  "url": "https://oklahoma.gov/oag/news/newsroom/2026/december/drummond-sues-u-s-department-of-justice-to-force-release-of-withheld-epstein-files.html",
+  "date": "2026-12-18",
+  "category": "government",
+  "institution": "U.S. Department of Justice",
+  "summary": "Oklahoma Attorney General Gentner Drummond filed suit in federal court in Tulsa under the new Epstein files law, asking a judge to order the Justice Department to list every withheld or redacted record within 14 days and release the rest within 30. The state says roughly 200,000 pages were held back under privileges the law does not allow.",
+  "status": "lawsuit",
+  "location": "United States, Oklahoma",
+  "case": "epstein",
+  "added": "2026-12-19T02:39:41Z"
+ },
+ {
+  "title": "Livermore school and park districts agree to $1.45M settlement over abuse by a former campus supervisor",
+  "source": "Pleasanton Weekly",
+  "url": "https://www.pleasantonweekly.com/crime/2026/12/18/livermore-school-park-districts-settle-child-sex-abuse-suit-for-1-45m/",
+  "date": "2026-12-18",
+  "category": "school",
+  "institution": "Livermore Valley Joint Unified School District",
+  "summary": "The Livermore Valley Joint Unified School District and the Livermore Area Recreation and Park District reached a conditional $1.45 million settlement of a 2023 suit alleging staff saw warning signs but failed to stop grooming and abuse of a girl by Jason Quero, who worked for both agencies and was later convicted of abusing another student. The case had been set for trial in February 2027.",
+  "status": "settlement",
+  "location": "United States, California",
+  "added": "2026-12-19T02:39:41Z"
+ },
+ {
+  "title": "Former Hudson, Wisconsin elementary teacher sentenced to five years in prison for child sex offenses",
+  "source": "WEAU",
+  "url": "https://www.weau.com/2026/12/18/former-hudson-elementary-teacher-sentenced-child-sex-crimes/",
+  "date": "2026-12-18",
+  "category": "school",
+  "institution": "Hudson School District",
+  "summary": "Abigail Faust, a former fifth-grade teacher at River Crest Elementary in Hudson, was sentenced to five years of initial confinement and five years of extended supervision after pleading guilty to child enticement and second-degree sexual assault of a child. Investigators say concerns about her surfaced during a separate probe of another teacher at the school.",
+  "status": "conviction",
+  "location": "United States, Wisconsin",
+  "added": "2026-12-19T02:39:41Z"
+ },
+ {
   "title": "Michigan AG's final Archdiocese of Detroit report lists 156 clergy accused of abuse since 1950",
   "source": "WILX",
   "url": "https://www.wilx.com/2026/12/18/ag-nessel-releases-report-clergy-abuse-archdiocese-detroit/",
@@ -306,6 +343,18 @@
   "added": "2026-12-17T08:33:14Z"
  },
  {
+  "title": "NRC and KRO-NCRV report Maastricht church and prosecutors kept a caretaker's abuse of 25 boys quiet for decades",
+  "source": "DutchNews.nl",
+  "url": "https://www.dutchnews.nl/2026/12/church-and-prosecutors-hid-maastricht-child-abuse-for-45-years/",
+  "date": "2026-12-16",
+  "category": "religious",
+  "institution": "Catholic Church in the Netherlands",
+  "summary": "A joint investigation by NRC and KRO-NCRV found that a caretaker at Maastricht's Sint-Servaas basilica confessed in 1981 to abusing at least 25 boys, but prosecutors dropped the case and the files were kept out of public view and out of the national church abuse inquiry. The Roermond bishop has apologised but declined to answer questions.",
+  "status": "investigation",
+  "location": "Netherlands, Limburg",
+  "added": "2026-12-19T02:39:41Z"
+ },
+ {
   "title": "Former Findlay High School volunteer gymnastics coach indicted on 31 child exploitation-related counts",
   "source": "Cleveland 19 News",
   "url": "https://www.cleveland19.com/2026/12/16/former-volunteer-high-school-coach-accused-dozens-sex-crimes-against-minors/",
@@ -485,6 +534,18 @@
   "status": "conviction",
   "location": "United Kingdom, Scotland",
   "added": "2026-12-16T14:34:17Z"
+ },
+ {
+  "title": "Former Page High School coach in Greensboro pleads guilty to sex crimes involving students, gets long prison term",
+  "source": "WFMY (via Yahoo News)",
+  "url": "https://www.yahoo.com/news/us/articles/former-page-coach-pleads-guilty-170651695.html",
+  "date": "2026-12-15",
+  "category": "school",
+  "institution": "Guilford County Schools",
+  "summary": "Former Page High School teacher and coach Mark Johnson Jr. pleaded guilty to statutory rape, statutory sex offense and indecent liberties with a student and received three consecutive sentences of 20 to 29 years each. The investigation, which began in 2023 after a parent found messages, also linked him to a student at a Winston-Salem charter school where he previously worked.",
+  "status": "conviction",
+  "location": "United States, North Carolina",
+  "added": "2026-12-19T02:39:41Z"
  },
  {
   "title": "Australian Christian Brothers survivors' claims frozen while court weighs scheme shifting liability to schools body",
@@ -750,6 +811,18 @@
   "status": "lawsuit",
   "location": "United States, Michigan",
   "added": "2026-12-15T14:44:57Z"
+ },
+ {
+  "title": "Former Pacific Office Automation sales manager sues, saying company ignored ex-CEO's sexual abuse of staff",
+  "source": "The Oregonian (via The Chronicle)",
+  "url": "https://www.chronline.com/stories/former-oregon-ceo-sexually-abused-employees-for-years-because-company-looked-the-other-way,413374",
+  "date": "2026-12-14",
+  "category": "company",
+  "institution": "Pacific Office Automation",
+  "summary": "A former sales manager filed a $15 million suit alleging that Beaverton-based Pacific Office Automation knew former CEO Doug Pitassi harassed and sexually assaulted employees and failed to act, including by lending him money to settle earlier claims. Pitassi, who was fired in 2024 and has not been charged, denies the allegations.",
+  "status": "lawsuit",
+  "location": "United States, Oregon",
+  "added": "2026-12-19T02:39:41Z"
  },
  {
   "title": "Seventh Circuit upholds University of Wisconsin win in ex-athlete's Title IX bias suit over sexual assault expulsion",
