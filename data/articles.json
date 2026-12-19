@@ -1,5 +1,42 @@
 [
  {
+  "title": "Three Epstein survivors file proposed class action saying DOJ file releases exposed about 180 victims' names",
+  "source": "ABC News",
+  "url": "https://abcnews.com/Politics/epstein-victims-sue-new-law-rep-garcia-demands/story?id=139040339",
+  "date": "2026-12-18",
+  "category": "government",
+  "institution": "U.S. Department of Justice",
+  "summary": "Hours after Congress overrode the veto of the second Epstein files law, three survivors sued Attorney General Todd Blanche and the Justice Department in Manhattan federal court, alleging earlier releases exposed roughly 180 victims' identities despite warnings. They seek damages and an order pausing further releases until a court-appointed special master oversees redactions.",
+  "status": "lawsuit",
+  "location": "United States, New York",
+  "case": "epstein",
+  "added": "2026-12-19T14:44:43Z"
+ },
+ {
+  "title": "Family sues Kansas City, Kansas Public Schools over sexual assault of a student by classmates in a school bathroom",
+  "source": "KMBC",
+  "url": "https://www.kmbc.com/article/kansas-city-kck-family-files-lawsuit-against-school-district-after-sexual-assault-allegations/74747521",
+  "date": "2026-12-18",
+  "category": "school",
+  "institution": "Kansas City, Kansas Public Schools",
+  "summary": "A family alleges the district failed to supervise students and protect their son, who they say was attacked and sexually assaulted by a group of older students in an Eisenhower Middle School bathroom in April. The suit claims the attack was retaliation for a safety report he made; several students face juvenile charges.",
+  "status": "lawsuit",
+  "location": "United States, Kansas",
+  "added": "2026-12-19T14:44:43Z"
+ },
+ {
+  "title": "Former New Franklin R-1 middle school teacher now faces federal enticement charge on top of state sex charges",
+  "source": "KRCG",
+  "url": "https://krcgtv.com/news/local/former-new-franklin-middle-school-teacher-faces-federal-charges-in-minor-enticement-case",
+  "date": "2026-12-18",
+  "category": "school",
+  "institution": "New Franklin R-1 School District",
+  "summary": "Federal prosecutors filed a complaint charging former New Franklin Middle School teacher Bean with enticement of a minor, adding to 11 state felony counts filed in November over alleged sexual contact with a student. The federal charge carries 10 years to life if he is convicted.",
+  "status": "charges",
+  "location": "United States, Missouri",
+  "added": "2026-12-19T14:44:43Z"
+ },
+ {
   "title": "Former Nine O'Clock Service priest Chris Brain jailed for 16 years for rape and indecent assaults on 11 women",
   "source": "CNN (via KAKE)",
   "url": "https://www.kake.com/news/national/former-christian-priest-who-presented-sexual-abuse-as-ordained-by-god-sentenced-for-rape-in/article_b18750f4-9dee-448a-a259-bd775c1e8c70.html",
@@ -389,6 +426,30 @@
   "status": "policy",
   "location": "Australia",
   "added": "2026-12-17T08:33:14Z"
+ },
+ {
+  "title": "Vermont Supreme Court rules no-limit law for child sex abuse claims overrides deadlines for suing estates",
+  "source": "VTDigger",
+  "url": "https://vtdigger.org/2026/12/16/vermont-supreme-court-backs-law-allowing-victims-of-childhood-sexual-abuse-to-bring-cases-at-any-time/",
+  "date": "2026-12-16",
+  "category": "government",
+  "institution": "Vermont Supreme Court",
+  "summary": "In a unanimous decision, the court held that Vermont's 2019 law letting childhood sexual abuse claims be brought at any time prevails over the separate deadline for claims against a deceased person's estate, reviving a suit against the estate of a man who died in state custody while awaiting trial. The ruling could expose estates to such claims years after an accused abuser's death.",
+  "status": "verdict",
+  "location": "United States, Vermont",
+  "added": "2026-12-19T14:44:43Z"
+ },
+ {
+  "title": "MBC's PD Notebook airs three former students' sexual abuse allegations against ex-Seoul National University professor",
+  "source": "STARNEWS",
+  "url": "https://www.starnewskorea.com/en/star/2026/12/16/2026121600564636463",
+  "date": "2026-12-16",
+  "category": "school",
+  "institution": "Seoul National University",
+  "summary": "An MBC investigative program reported that three women who studied under a former Seoul National University professor accuse him of sexual assault or abuse in separate incidents, one tied to her graduate program; one has filed a criminal complaint. The professor, identified only by an initial, denies the allegations.",
+  "status": "allegation",
+  "location": "South Korea, Seoul",
+  "added": "2026-12-19T14:44:43Z"
  },
  {
   "title": "NRC and KRO-NCRV report Maastricht church and prosecutors kept a caretaker's abuse of 25 boys quiet for decades",

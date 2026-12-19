@@ -1,5 +1,5 @@
 {
- "verified": "2026-11-10",
+ "verified": "2026-12-19",
  "states": [
   {
    "state": "Alabama",
@@ -824,13 +824,14 @@
    "window": "Permanent revival: all expired child sexual abuse claims revived in 2019 (no deadline).",
    "criminal_adult": "No limit for sexual assault and aggravated sexual assault (13 V.S.A. § 4501(a)).",
    "criminal_child": "No limit for aggravated sexual assault and sexual exploitation; 40 years for lewd conduct with a child.",
-   "recent_change": "2019: Act 37 eliminated the civil limit and revived expired claims (extended to physical abuse in 2021).",
+   "recent_change": "2019: Act 37 eliminated the civil limit and revived expired claims (extended to physical abuse in 2021). Dec. 2026: the Vermont Supreme Court held the no-limit rule also overrides the separate deadline for claims against a deceased person's estate.",
    "confidence": "high",
    "notes": "Sources differ on the adult civil deadline; confirm with an attorney.",
    "sources": [
     "https://legislature.vermont.gov/statutes/section/12/023/00522",
     "https://childusa.org/law/vermont/sex-abuse-sol/",
-    "https://www.shubinlaw.com/?p=11436"
+    "https://www.shubinlaw.com/?p=11436",
+    "https://vtdigger.org/2026/12/16/vermont-supreme-court-backs-law-allowing-victims-of-childhood-sexual-abuse-to-bring-cases-at-any-time/"
    ],
    "checked": true
   },
