@@ -1,5 +1,67 @@
 [
  {
+  "title": "US Senate adopts rule barring senators from sexual relationships with any Senate employee",
+  "source": "KATV (The National News Desk)",
+  "url": "https://katv.com/news/nation-world/senate-unanimously-bans-senators-from-sexual-relationships-with-staff",
+  "date": "2026-12-20",
+  "category": "government",
+  "institution": "U.S. Congress",
+  "summary": "Senators approved the rules change by unanimous consent at the end of an overnight session, extending the ban to all Senate staff and interns. It follows a year in which three House members resigned after allegations or ethics findings about staff relationships or misconduct, which they deny.",
+  "status": "policy",
+  "location": "United States, District of Columbia",
+  "added": "2026-12-21T02:44:31Z"
+ },
+ {
+  "title": "RCMP board orders Fort St. John constable to resign or be dismissed for sexually assaulting a colleague",
+  "source": "iNFOnews.ca",
+  "url": "https://infonews.ca/news/8012320/rookie-bc-rcmp-officer-fired-after-drunkenly-sexually-assaulting-colleague",
+  "date": "2026-12-20",
+  "category": "government",
+  "institution": "Royal Canadian Mounted Police",
+  "summary": "An RCMP conduct decision dated November 27 found, on the civil standard of proof, that a new officer sexually assaulted a fellow member at a 2023 party for colleagues. A second allegation was not established. The process was disciplinary, not criminal.",
+  "status": "policy",
+  "location": "Canada, British Columbia",
+  "added": "2026-12-21T02:44:31Z"
+ },
+ {
+  "title": "Australian Defence member charged over recording device found aboard HMAS Leeuwin; court martial set for 2027",
+  "source": "Mirage News (Australian Department of Defence)",
+  "url": "https://www.miragenews.com/defence-issues-statement-on-hmas-leeuwin-19-1797812/",
+  "date": "2026-12-19",
+  "category": "government",
+  "institution": "Australian Defence Force",
+  "summary": "Defence says a serving member has been charged after a video recording device was discovered on the navy ship in October while it was docked in Cairns. The member, who has not been named, will face a court martial in 2027; the navy also ordered checks of bathrooms across its fleet.",
+  "status": "charges",
+  "location": "Australia, Queensland",
+  "added": "2026-12-21T02:44:31Z"
+ },
+ {
+  "title": "Former Rotherham youth worker tells grooming gangs inquiry that police and council put reputation first",
+  "source": "BBC News (via Yahoo News Canada)",
+  "url": "https://ca.news.yahoo.com/grooming-gangs-made-victims-dig-224959297.html",
+  "date": "2026-12-19",
+  "category": "government",
+  "institution": "UK National Inquiry into Grooming Gangs",
+  "summary": "Jayne Senior, who helped expose child sexual exploitation in Rotherham, testified that South Yorkshire Police and the council appeared more worried about their image than about abused children. She said she passed information to the authorities for years and has seen no change in culture.",
+  "status": "investigation",
+  "location": "United Kingdom, England",
+  "case": "uk-grooming-gangs",
+  "added": "2026-12-21T02:44:31Z"
+ },
+ {
+  "title": "Batavia parish refuses to pay $1 million toward Buffalo diocese's $327 million abuse settlement",
+  "source": "The Daily News (via BishopAccountability.org)",
+  "url": "https://www.bishop-accountability.org/2026/12/catholic-clergy-abuse-victim-seeks-closure-questions-stance-taken-by-ascension-parish/",
+  "date": "2026-12-19",
+  "category": "religious",
+  "institution": "Diocese of Buffalo",
+  "summary": "Ascension Parish is declining to open its account for the contribution it was asked to make, citing a Vatican decree, while an abuse survivor says the process has dragged on too long. The parish's representative says the diocese has until early January to raise $125 million and that no court has ordered the parish payments.",
+  "status": "settlement",
+  "location": "United States, New York",
+  "case": "catholic-church-us",
+  "added": "2026-12-21T02:44:31Z"
+ },
+ {
   "title": "Former Michigan football staffer adds state suit naming Sherrone Moore and the university",
   "source": "Law Commentary",
   "url": "https://www.lawcommentary.com/articles/paige-shiver-sherrone-moore-michigan-sexual-abuse-lawsuit",
@@ -46,6 +108,79 @@
   "status": "charges",
   "location": "United States, Kentucky",
   "added": "2026-12-20T08:39:44Z"
+ },
+ {
+  "title": "Former 'Scrubs' writer-producer Eric Weinberg convicted of rape and sexual assault by Los Angeles jury",
+  "source": "FOX 11 Los Angeles",
+  "url": "https://www.foxla.com/news/scrubs-eric-weinberg-convicted-of-rape",
+  "date": "2026-12-18",
+  "category": "company",
+  "institution": "Hollywood industry",
+  "summary": "Jurors found the former television producer guilty of 11 felonies and 11 misdemeanors, with the felony convictions involving three women; he was acquitted of felony counts involving four others, and one charge ended in a mistrial. He maintained the encounters were consensual and returns to court January 6 for a trial on aggravating factors.",
+  "status": "conviction",
+  "location": "United States, California",
+  "case": "hollywood-metoo",
+  "added": "2026-12-21T02:44:31Z"
+ },
+ {
+  "title": "Emanuel County, Georgia sheriff's deputy fired and charged with sexual battery after state investigation",
+  "source": "WRDW",
+  "url": "https://www.wrdw.com/2026/12/18/emanuel-county-deputy-fired-after-warrants-accuse-him-sexual-battery/",
+  "date": "2026-12-18",
+  "category": "government",
+  "institution": "Emanuel County Sheriff's Office",
+  "summary": "The Georgia Bureau of Investigation obtained misdemeanor warrants for sexual battery and simple battery against deputy Frank Scruggs over an alleged off-duty incident at a Swainsboro business. The sheriff's office dismissed him the same day; the charges have not been proven.",
+  "status": "charges",
+  "location": "United States, Georgia",
+  "added": "2026-12-21T02:44:31Z"
+ },
+ {
+  "title": "Former Anderson County, Kansas jail officer arrested over alleged sexual relations with an inmate",
+  "source": "KSNF (via Yahoo News)",
+  "url": "https://www.yahoo.com/news/us/articles/former-southeast-kansas-jailer-accused-040202215.html",
+  "date": "2026-12-18",
+  "category": "government",
+  "institution": "Anderson County Sheriff's Office (Kansas)",
+  "summary": "A former Anderson County Jail officer was arrested on suspicion of unlawful sexual relations after the sheriff asked the Kansas Bureau of Investigation to look into conduct alleged between November 2025 and April 2026. The allegations have not been tested in court.",
+  "status": "investigation",
+  "location": "United States, Kansas",
+  "added": "2026-12-21T02:44:31Z"
+ },
+ {
+  "title": "Ten women describe alleged abuse by federal prison staff and how their reports were handled",
+  "source": "The Marshall Project / ProPublica",
+  "url": "https://www.themarshallproject.org/2026/12/18/federal-prison-sexual-abuse-women-profiles",
+  "date": "2026-12-18",
+  "category": "government",
+  "institution": "Federal Bureau of Prisons",
+  "summary": "Women held at prisons including Tallahassee, Aliceville, Carswell, Waseca and Dublin say they were rarely believed when they reported staff. The reporters counted more than 185 cases of employees accused of sexual abuse in federal women's prisons, implicating more than 96 officers.",
+  "status": "investigation",
+  "location": "United States",
+  "added": "2026-12-21T02:44:31Z"
+ },
+ {
+  "title": "New York prison agency kept accused guards in women's prisons; lawsuits now allege dozens more assaults",
+  "source": "Central Current (New York Focus)",
+  "url": "https://centralcurrent.org/new-york-didnt-reassign-prison-guards-accused-of-sexual-assault-now-they-face-dozens-more-allegations/",
+  "date": "2026-12-18",
+  "category": "government",
+  "institution": "New York State Department of Corrections and Community Supervision",
+  "summary": "An investigation found that people matching four guards accused in a 2003 suit are alleged in Adult Survivors Act cases to have assaulted at least 36 women, 14 of them after that suit was filed. None of the four has been criminally charged; the agency says it has zero tolerance for abuse and that an allegation alone does not prove wrongdoing.",
+  "status": "investigation",
+  "location": "United States, New York",
+  "added": "2026-12-21T02:44:31Z"
+ },
+ {
+  "title": "US Education Department launches nationwide survey on sexual misconduct by school staff",
+  "source": "PJ Media",
+  "url": "https://pjmedia.com/catherinesalgado/2026/12/18/education-department-investigates-abuse-allegations-in-schools-nationwide-n4960547",
+  "date": "2026-12-18",
+  "category": "government",
+  "institution": "U.S. Department of Education",
+  "summary": "The department's Office for Civil Rights will survey administrators, teachers and students on the extent of staff misconduct and review state and district policies, including the practice of moving accused employees between schools. It plans to publish a report next year.",
+  "status": "policy",
+  "location": "United States",
+  "added": "2026-12-21T02:44:31Z"
  },
  {
   "title": "Justin Timberlake says in new docuseries he was sexually abused as a toddler at a Memphis church daycare",
@@ -326,6 +461,30 @@
   "status": "charges",
   "location": "Australia, Queensland",
   "added": "2026-12-18T08:33:22Z"
+ },
+ {
+  "title": "Ghana Education Service interdicts 10 teachers over alleged sexual harassment of students",
+  "source": "Ghanaian Times",
+  "url": "https://ghanaiantimes.com.gh/ges-interdicts-10-teachers-over-alleged-sexual-harassment/",
+  "date": "2026-12-17",
+  "category": "school",
+  "institution": "Ghana Education Service",
+  "summary": "The service interdicted staff from six senior high schools and two basic schools after receiving reports of harassment of learners. Administrative investigations will determine the facts and any further action.",
+  "status": "investigation",
+  "location": "Ghana",
+  "added": "2026-12-21T02:44:31Z"
+ },
+ {
+  "title": "Mother Jones examines San Francisco's Life Learning Academy after former dean's arrest on abuse charges",
+  "source": "Mother Jones",
+  "url": "https://motherjones.com/politics/2026/12/life-learning-academy-san-francisco-public-charter-sexual-abuse-allegations",
+  "date": "2026-12-17",
+  "category": "school",
+  "institution": "Life Learning Academy",
+  "summary": "The public charter school's former dean of student affairs was arrested in November and booked on felony charges after a former student reported abuse. The magazine reports the school did not tell the state credentialing commission about his firing, as California law requires; the school says it will cooperate with law enforcement.",
+  "status": "investigation",
+  "location": "United States, California",
+  "added": "2026-12-21T02:44:31Z"
  },
  {
   "title": "Seattle Public Schools approves $10M settlement over a former Rainier View Elementary teacher's abuse",
@@ -655,6 +814,30 @@
   "status": "policy",
   "location": "Australia",
   "added": "2026-12-17T08:33:14Z"
+ },
+ {
+  "title": "Caldwell, Idaho school bus driver charged after allegedly altering photos of children into abuse images",
+  "source": "KIVI-TV",
+  "url": "https://www.kivitv.com/caldwell/caldwell-school-bus-driver-arrested-accused-of-digitally-altering-photos-of-children-to-appear-nude",
+  "date": "2026-12-16",
+  "category": "company",
+  "institution": "Caldwell Transportation Company",
+  "summary": "Douglas Allan Mitchell, who drove for a contractor serving several school districts, faces four counts of possessing sexually exploitative material. Investigators believe some of the source photos may have been taken as children boarded a bus and expect further charges.",
+  "status": "charges",
+  "location": "United States, Idaho",
+  "added": "2026-12-21T02:44:31Z"
+ },
+ {
+  "title": "Gloversville, N.Y. school bus aide employed by contractor charged with sexually abusing a child on a bus",
+  "source": "The Leader-Herald (Daily Gazette)",
+  "url": "https://www.dailygazette.com/leader_herald/news/gloversville-bus-aide-sexual-abuse/article_494f182c-eebb-484f-991d-c80e538c6f96.html",
+  "date": "2026-12-16",
+  "category": "company",
+  "institution": "Brown Transportation/STA",
+  "summary": "Dennis G. Edwards is charged with felony first-degree sexual abuse after a sheriff's investigation that began with a November referral. The bus company says it took him off routes when told of the complaint and fired him after his arrest; the school district says he was not its employee.",
+  "status": "charges",
+  "location": "United States, New York",
+  "added": "2026-12-21T02:44:31Z"
  },
  {
   "title": "Vermont Supreme Court rules no-limit law for child sex abuse claims overrides deadlines for suing estates",
