@@ -1,5 +1,29 @@
 [
  {
+  "title": "Researcher counts 434 alleged sex crime cases involving police and corrections officers in 2026",
+  "source": "Mother Jones",
+  "url": "https://www.motherjones.com/politics/2026/12/police-officer-sexual-assault-2026-consent-loophole/",
+  "date": "2026-12-31",
+  "category": "government",
+  "institution": "US police and corrections agencies",
+  "summary": "A tally by the Police Sexual Violence Project found more than one officer charged with a sex crime per day this year, with no national database tracking such cases. The report notes that many states still let officers argue consent when the other person was in their custody.",
+  "status": "investigation",
+  "location": "United States",
+  "added": "2026-12-31T20:35:23Z"
+ },
+ {
+  "title": "Chicago Public Schools agrees to $5 million settlement over alleged assault of a student by classmates after dismissal",
+  "source": "Chicago Tribune (via Yahoo News)",
+  "url": "https://www.yahoo.com/news/us/articles/cps-agrees-5-million-settlement-194300428.html",
+  "date": "2026-12-31",
+  "category": "school",
+  "institution": "Chicago Public Schools",
+  "summary": "The Board of Education agreed to pay $5 million to resolve a suit alleging a National Teachers Academy student was sexually assaulted by classmates in a secluded staff lot after school in March. The deal still needs board approval; claims against a district contractor remain pending.",
+  "status": "settlement",
+  "location": "United States, Illinois",
+  "added": "2026-12-31T20:35:23Z"
+ },
+ {
   "title": "Survivors object as Australian government awards Jesuit-founded charity $6.27m to run abuse prevention helpline",
   "source": "ABC News (Australia)",
   "url": "https://www.abc.net.au/news/2026-12-31/jesuit-social-services-helpline/107158608",
@@ -10,6 +34,31 @@
   "status": "policy",
   "location": "Australia",
   "added": "2026-12-31T08:34:37Z"
+ },
+ {
+  "title": "New Mexico truth commission report says authorities failed to act on abuse claims at Epstein's Zorro Ranch",
+  "source": "PBS NewsHour (AP)",
+  "url": "https://pbs.org/newshour/nation/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-state-report-says",
+  "date": "2026-12-30",
+  "category": "government",
+  "institution": "State of New Mexico",
+  "summary": "A legislative commission found that law enforcement did not follow up on reports of trafficking and abuse at Jeffrey Epstein's New Mexico ranch, deferred to other jurisdictions, and let him avoid sex offender registration in the state. It issued 18 recommendations, including stronger registration rules and a longer statute of limitations.",
+  "status": "investigation",
+  "location": "United States, New Mexico",
+  "case": "epstein",
+  "added": "2026-12-31T20:35:23Z"
+ },
+ {
+  "title": "Former Sevastopol, Wisconsin elementary principal pleads not guilty to sexual misconduct charges involving a former student",
+  "source": "FOX 11 News",
+  "url": "https://fox11online.com/news/local/jury-trial-set-for-former-sevastopol-principal-charged-with-sex-assault-in-minnesota-door-county-wisconsin-student-sexual-mary-lynn-donaldson-robbinsdale-elemenary-school",
+  "date": "2026-12-30",
+  "category": "school",
+  "institution": "Sevastopol School District",
+  "summary": "Mary Lynn Donaldson faces two counts of criminal sexual misconduct in Hennepin County, Minnesota, with prosecutors alleging she abused a former student, including while she held authority over him at school. She pleaded not guilty and a jury trial is set for May; she left the Sevastopol district in 2016.",
+  "status": "charges",
+  "location": "United States, Minnesota",
+  "added": "2026-12-31T20:35:23Z"
  },
  {
   "title": "Fort Smith coach placed on leave and given termination notice after alleged assault on wrestling team bus",
@@ -108,6 +157,43 @@
   "added": "2026-12-31T08:34:37Z"
  },
  {
+  "title": "AP: seven years into New Hampshire's youth detention abuse scandal, dozens of claimants have died awaiting resolution",
+  "source": "WCAX (AP)",
+  "url": "https://www.wcax.com/2026/12/29/years-into-new-hampshires-youth-detention-scandal-dozens-victims-have-died-waiting-justice/",
+  "date": "2026-12-29",
+  "category": "government",
+  "institution": "State of New Hampshire",
+  "summary": "More than 2,200 people have alleged abuse at state youth facilities and over 1,100 lawsuits have been filed, but only one case has gone to trial and at least 60 claimants have died. The state settlement fund, paused for over a year after legislative changes, still has about 1,500 claims to process under a new administrator.",
+  "status": "lawsuit",
+  "location": "United States, New Hampshire",
+  "case": "new-hampshire-ydc",
+  "added": "2026-12-31T20:35:23Z"
+ },
+ {
+  "title": "Irish survivors' lawyers urge Christian Brothers to change legal strategy after Archbishop Eamon Martin's criticism",
+  "source": "Irish Examiner",
+  "url": "https://www.irishexaminer.com/news/courtandcrime/arid-41955262.html",
+  "date": "2026-12-29",
+  "category": "religious",
+  "institution": "Christian Brothers",
+  "summary": "Because the order has not named a representative to accept abuse claims, claimants must sue every brother who served on its board at the relevant time. Ireland's Catholic primate said the approach has retraumatised survivors; the order says it limits legal costs and that it settled 27 cases this year.",
+  "status": "lawsuit",
+  "location": "Ireland",
+  "added": "2026-12-31T20:35:23Z"
+ },
+ {
+  "title": "Headmaster of a Baripada, Odisha higher secondary school arrested under POCSO over alleged harassment of a student",
+  "source": "Sambad English",
+  "url": "https://sambadenglish.com/latest-news/baripada-headmaster-arrested-under-pocso-act-for-allegedly-harassing-class-ix-student-12959347",
+  "date": "2026-12-29",
+  "category": "school",
+  "institution": "Baripada higher secondary school (Mayurbhanj, Odisha)",
+  "summary": "Police in Mayurbhanj district arrested the head of a block-grant school after parents complained he repeatedly sexually harassed a student. A case was registered under the POCSO Act and the investigation is continuing.",
+  "status": "charges",
+  "location": "India, Odisha",
+  "added": "2026-12-31T20:35:23Z"
+ },
+ {
   "title": "Junction City, Arkansas high school teacher arrested on child sexual assault charges after district report",
   "source": "ByteWire News",
   "url": "https://bytewire.news/south-arkansas-teacher-arrested-felony-child-sex-crime-charges/",
@@ -142,6 +228,31 @@
   "status": "investigation",
   "location": "Canada, Ontario",
   "added": "2026-12-31T02:38:46Z"
+ },
+ {
+  "title": "Tucson care facility nurse assistant arrested on charges of sexually assaulting a vulnerable adult patient",
+  "source": "AZFamily",
+  "url": "https://azfamily.com/2026/12/29/care-center-employee-accused-sexually-assaulting-vulnerable-patient-tucson",
+  "date": "2026-12-28",
+  "category": "company",
+  "institution": "Santa Rosa Care Facility",
+  "summary": "An employee of the Tucson facility was arrested and charged with sexual assault, kidnapping and vulnerable adult abuse involving a patient. He denies the allegations.",
+  "status": "charges",
+  "location": "United States, Arizona",
+  "added": "2026-12-31T20:35:23Z"
+ },
+ {
+  "title": "Boy Scouts abuse trust is paying survivors 4.7% of their assessed claim values, leaving most awards far below their worth",
+  "source": "Eastern New Mexico News",
+  "url": "https://enmnews.com/2026/12/28/boy-scouts-survivor-gets-payout-after-50-years-torment",
+  "date": "2026-12-28",
+  "category": "company",
+  "institution": "Boy Scouts of America (Scouting America)",
+  "summary": "Under the bankruptcy plan approved in 2022, the survivors' trust can currently pay only a small fraction of each assessed claim, so a claim valued at the $2.75 million maximum yields under $130,000 before fees. The trust may never be able to pay awards in full given the volume of claims.",
+  "status": "settlement",
+  "location": "United States",
+  "case": "boy-scouts",
+  "added": "2026-12-31T20:35:23Z"
  },
  {
   "title": "FTC, Utah and Pennsylvania sue Roblox and its CEO, alleging the platform misled parents about child safety",
@@ -227,6 +338,18 @@
   "status": "charges",
   "location": "India, Tamil Nadu",
   "added": "2026-12-31T02:38:46Z"
+ },
+ {
+  "title": "Roblox agrees to pay Texas $75 million and add age checks and chat limits to settle child safety suit",
+  "source": "FOX 7 Austin",
+  "url": "https://www.fox7austin.com/news/roblox-settles-texas-child-safety-lawsuit-75m-agrees-new-protections",
+  "date": "2026-12-24",
+  "category": "company",
+  "institution": "Roblox",
+  "summary": "Texas had alleged Roblox misled families about safety features and the risk of contact from predators. Without admitting liability, the company agreed to pay $75 million in installments, require age verification for chat, bar most adult-to-minor chat, and submit to independent assessments.",
+  "status": "settlement",
+  "location": "United States, Texas",
+  "added": "2026-12-31T20:35:23Z"
  },
  {
   "title": "Investigators say ex-Stillwater prison chaplain helped an inmate obtain and sell child abuse images inside the prison",
