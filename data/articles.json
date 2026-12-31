@@ -1,5 +1,101 @@
 [
  {
+  "title": "Survivors object as Australian government awards Jesuit-founded charity $6.27m to run abuse prevention helpline",
+  "source": "ABC News (Australia)",
+  "url": "https://www.abc.net.au/news/2026-12-31/jesuit-social-services-helpline/107158608",
+  "date": "2026-12-31",
+  "category": "government",
+  "institution": "Australian Attorney-General's Department",
+  "summary": "The federal government contracted Jesuit Social Services to run Stop It Now!, a national child sexual abuse prevention helpline recommended by the royal commission. Some survivors of clergy abuse criticised giving the funding to a Catholic-founded group; the government and the charity defended the choice.",
+  "status": "policy",
+  "location": "Australia",
+  "added": "2026-12-31T08:34:37Z"
+ },
+ {
+  "title": "Snap agrees to $337 million settlement with 38 attorneys general over alleged child safety failures on Snapchat",
+  "source": "Minnesota Attorney General's Office",
+  "url": "https://www.ag.state.mn.us/Office/Communications/2026/12/30_Snapchat.asp",
+  "date": "2026-12-30",
+  "category": "company",
+  "institution": "Snap Inc.",
+  "summary": "A coalition of 38 state attorneys general reached a consent settlement with Snap over claims that Snapchat's design and weak safeguards exposed young users to exploitation and that the company was slow to help police with crimes against children. Snap agreed to measures including nudity blurring, limits on contact between teens and unknown adults and better cooperation with law enforcement.",
+  "status": "settlement",
+  "location": "United States",
+  "added": "2026-12-31T08:34:37Z"
+ },
+ {
+  "title": "Spanish cardinal steps down as archbishop of Rabat amid Vatican inquiry into misconduct claims by adult women",
+  "source": "OSV News",
+  "url": "https://www.osvnews.com/spanish-cardinal-resigns-post-during-vatican-investigation-into-allegations-of-sexual-abuse/",
+  "date": "2026-12-30",
+  "category": "religious",
+  "institution": "Holy See (Vatican)",
+  "summary": "Pope Leo XIV accepted the resignation of Cardinal Cristóbal López Romero as archbishop of Rabat while a Vatican investigation into allegations of sexual misconduct involving adult women remains unresolved. The cardinal has denied the allegations, and the Vatican has not released findings.",
+  "status": "investigation",
+  "location": "Morocco",
+  "added": "2026-12-31T08:34:37Z"
+ },
+ {
+  "title": "Former Liberty University student sues school, alleging a biased and drawn-out sexual misconduct investigation",
+  "source": "The Roys Report",
+  "url": "https://roysreport.com/liberty-university-grad-sues-school-for-mishandling-sex-assault-investigation/",
+  "date": "2026-12-30",
+  "category": "school",
+  "institution": "Liberty University",
+  "summary": "A former student who was accused and later cleared filed a federal suit claiming Liberty denied him due process, ignored his cross-complaint and kept its Title IX process going after the complaint was withdrawn. Liberty did not comment.",
+  "status": "lawsuit",
+  "location": "United States, Virginia",
+  "added": "2026-12-31T08:34:37Z"
+ },
+ {
+  "title": "Malaysian court upholds jail and caning for ex-patrol officer who sexually assaulted two students he picked up",
+  "source": "Bernama",
+  "url": "https://www.bernama.com/en/crime_courts/news.php?id=2653362",
+  "date": "2026-12-30",
+  "category": "government",
+  "institution": "Royal Malaysia Police",
+  "summary": "The Taiping High Court dismissed a former police patrol officer's appeal and upheld his seven-year sentence and caning for sexually assaulting two college students after offering them a ride while on patrol in 2020.",
+  "status": "conviction",
+  "location": "Malaysia, Perak",
+  "added": "2026-12-31T08:34:37Z"
+ },
+ {
+  "title": "Worker at Roy, Washington riding facility held on $4 million bail as detectives seek more possible victims",
+  "source": "KOMO News",
+  "url": "https://komonews.com/news/local/bail-set-at-4-million-for-roy-equestrian-worker-as-detectives-cite-more-sex-abuse-victims",
+  "date": "2026-12-30",
+  "category": "company",
+  "institution": "Equestrian facility in Roy, Washington",
+  "summary": "Kevin Coyne, a registered sex offender employed at a horse boarding and riding-lesson facility, faces child molestation and commercial sexual abuse of a minor charges. Pierce County detectives believe there may be more victims and are asking anyone with information to come forward.",
+  "status": "charges",
+  "location": "United States, Washington",
+  "added": "2026-12-31T08:34:37Z"
+ },
+ {
+  "title": "Junction City, Arkansas high school teacher arrested on child sexual assault charges after district report",
+  "source": "ByteWire News",
+  "url": "https://bytewire.news/south-arkansas-teacher-arrested-felony-child-sex-crime-charges/",
+  "date": "2026-12-29",
+  "category": "school",
+  "institution": "Junction City School District (Arkansas)",
+  "summary": "A Junction City High School teacher was arrested and charged with sexual assault and engaging children in sexually explicit conduct. The district said it received a misconduct allegation earlier in December, placed the employee on leave and reported it to the state child abuse hotline.",
+  "status": "charges",
+  "location": "United States, Arkansas",
+  "added": "2026-12-31T08:34:37Z"
+ },
+ {
+  "title": "Caesars Palace housekeeper sues, alleging the resort ignored her sexual harassment complaint against a union official",
+  "source": "Bloomberg Law",
+  "url": "https://news.bloomberglaw.com/daily-labor-report/caesars-palace-sued-for-ignoring-complaint-against-union-official",
+  "date": "2026-12-29",
+  "category": "company",
+  "institution": "Caesars Palace",
+  "summary": "A federal lawsuit filed in Nevada alleges Caesars Palace failed to investigate a housekeeper's report that a Culinary Union local director sexually harassed her and retaliated when she refused him. The claims have not been tested in court.",
+  "status": "lawsuit",
+  "location": "United States, Nevada",
+  "added": "2026-12-31T08:34:37Z"
+ },
+ {
   "title": "Ontario's Special Investigations Unit opens probe into sexual assault allegation involving Barrie police",
   "source": "Barrie 360",
   "url": "https://barrie360.com/siu-investigating-sexual-assault-allegation-barrie-police/",
@@ -34,6 +130,30 @@
   "status": "settlement",
   "location": "United States, Washington",
   "added": "2026-12-31T02:38:46Z"
+ },
+ {
+  "title": "Diocese of Orange removes San Clemente priest from ministry after arrest in sting involving a decoy minor",
+  "source": "ABC7 Los Angeles",
+  "url": "https://abc7.com/story/lady-fatima-catholic-church-priest-arrested-accused-arranging-meet-minor-sexual-purposes/20198325",
+  "date": "2026-12-27",
+  "category": "religious",
+  "institution": "Diocese of Orange",
+  "summary": "Orange County sheriff's deputies arrested Father Edward Becker of Our Lady of Fatima parish on suspicion of contacting and arranging to meet someone he believed was a minor for sexual purposes. The diocese said it removed him from public ministry and will cooperate with authorities.",
+  "status": "charges",
+  "location": "United States, California",
+  "added": "2026-12-31T08:34:37Z"
+ },
+ {
+  "title": "LAUSD reaches tentative settlement in suit claiming Panorama City school ignored a report of teacher abuse",
+  "source": "Hyperlocal Loop",
+  "url": "https://hyperlocalloop.com/lausd-reaches-tentative-settlement-in-panorama-city-elementary-abuse-lawsuit/",
+  "date": "2026-12-27",
+  "category": "school",
+  "institution": "Los Angeles Unified School District",
+  "summary": "A conditional settlement was filed in a lawsuit alleging that officials at Michelle Obama Elementary School failed to investigate after a family reported a teacher's inappropriate touching of a student. Terms were not disclosed, and the district had denied the allegations in earlier filings.",
+  "status": "settlement",
+  "location": "United States, California",
+  "added": "2026-12-31T08:34:37Z"
  },
  {
   "title": "Justice Department refuses to hand remaining Epstein files to Congress despite new disclosure law",
