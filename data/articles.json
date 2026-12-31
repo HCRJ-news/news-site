@@ -1,5 +1,78 @@
 [
  {
+  "title": "Ontario's Special Investigations Unit opens probe into sexual assault allegation involving Barrie police",
+  "source": "Barrie 360",
+  "url": "https://barrie360.com/siu-investigating-sexual-assault-allegation-barrie-police/",
+  "date": "2026-12-29",
+  "category": "government",
+  "institution": "Barrie Police Service",
+  "summary": "The provincial police watchdog says it was notified on December 26 of an alleged sexual assault involving the Barrie Police Service and opened an investigation. No other details have been released.",
+  "status": "investigation",
+  "location": "Canada, Ontario",
+  "added": "2026-12-31T02:38:46Z"
+ },
+ {
+  "title": "FTC, Utah and Pennsylvania sue Roblox and its CEO, alleging the platform misled parents about child safety",
+  "source": "Claims Journal (Bloomberg)",
+  "url": "https://www.claimsjournal.com/news/national/2026/12/28/342002.htm",
+  "date": "2026-12-28",
+  "category": "company",
+  "institution": "Roblox",
+  "summary": "A 122-page complaint filed in federal court in Utah alleges Roblox broke children's privacy and consumer protection laws by touting safeguards against predators that regulators call empty promises, and names CEO David Baszucki. Roblox says the claims are flawed and points to its age checks for chat.",
+  "status": "lawsuit",
+  "location": "United States, Utah",
+  "added": "2026-12-31T02:38:46Z"
+ },
+ {
+  "title": "Medical Lake School District to pay $400,000 over claim staff failed to report a student's abuse disclosure",
+  "source": "The Spokesman-Review (via Yahoo News)",
+  "url": "https://www.yahoo.com/news/us/articles/medical-lake-school-district-pay-030200067.html",
+  "date": "2026-12-28",
+  "category": "school",
+  "institution": "Medical Lake School District",
+  "summary": "The suit alleged staff at an elementary school on Fairchild Air Force Base looked into a pupil's 2022 abuse disclosure internally instead of notifying police or child protective services within 48 hours as state law requires. The district's insurance pool will pay the settlement, and the district admits no liability.",
+  "status": "settlement",
+  "location": "United States, Washington",
+  "added": "2026-12-31T02:38:46Z"
+ },
+ {
+  "title": "Justice Department refuses to hand remaining Epstein files to Congress despite new disclosure law",
+  "source": "The Washington Times",
+  "url": "https://www.washingtontimes.com/news/2026/dec/27/congress-justice-department-standoff-release-epstein-files/",
+  "date": "2026-12-27",
+  "category": "government",
+  "institution": "U.S. Department of Justice",
+  "summary": "In a Christmas Eve letter, the department told House Democrats it would not post the remaining records online or deliver copies to committee staff, saying the law only requires access in a DOJ reading room. Lawmakers dispute how many pages are still withheld, and the fight is expected to escalate in January.",
+  "status": "policy",
+  "location": "United States, District of Columbia",
+  "case": "epstein",
+  "added": "2026-12-31T02:38:46Z"
+ },
+ {
+  "title": "Los Angeles judge dismisses a former client's sexual abuse lawsuit against Pacific Clinics' Hollygrove center",
+  "source": "MyNewsLA",
+  "url": "https://mynewsla.com/courts/2026/12/26/judge-dismisses-womans-sexual-abuse-suit-vs-hollywood-clinic/",
+  "date": "2026-12-26",
+  "category": "company",
+  "institution": "Pacific Clinics",
+  "summary": "A Superior Court judge granted the nonprofit's motion to dismiss negligence, harassment and related claims involving its Hollygrove Children and Family Services clinic. The provider argued there was no evidence supporting the claims, and the self-represented plaintiff did not attend the hearing.",
+  "status": "lawsuit",
+  "location": "United States, California",
+  "added": "2026-12-31T02:38:46Z"
+ },
+ {
+  "title": "Tirunelveli government school drawing teacher removed and arrested under POCSO over complaints from 13 students",
+  "source": "The South First",
+  "url": "https://thesouthfirst.com/tamilnadu/tirunelveli-art-teacher-arrested-for-allegedly-sexually-harassing-13-schoolgirls-terminated-from-service/",
+  "date": "2026-12-25",
+  "category": "school",
+  "institution": "Government high school (Tirunelveli, Tamil Nadu)",
+  "summary": "Police registered a POCSO case after students complained to the headmaster about a part-time drawing teacher, who was arrested after reportedly evading police for several days. The district's chief education officer removed him from service.",
+  "status": "charges",
+  "location": "India, Tamil Nadu",
+  "added": "2026-12-31T02:38:46Z"
+ },
+ {
   "title": "Investigators say ex-Stillwater prison chaplain helped an inmate obtain and sell child abuse images inside the prison",
   "source": "MPR News",
   "url": "https://mprnews.org/story/2026/12/22/ex-stillwater-prison-chaplain-accused-of-giving-child-sex-abuse-materials-to-inmates",
