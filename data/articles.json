@@ -1,5 +1,17 @@
 [
  {
+  "title": "Cincinnati retirement village laundry aide charged with raping a resident with dementia",
+  "source": "FOX19",
+  "url": "https://www.fox19.com/2026/12/31/retirement-home-employee-accused-raping-patient-with-dementia-court-docs-says/",
+  "date": "2026-12-31",
+  "category": "company",
+  "institution": "Western Hills Retirement Village",
+  "summary": "A laundry aide at Western Hills Retirement Village faces three rape counts over the alleged assault of a resident with dementia, with bond set at $450,000. The facility says it called police immediately, that he no longer works there and that it is cooperating; the charges are unproven.",
+  "status": "charges",
+  "location": "United States, Ohio",
+  "added": "2027-01-01T02:34:09Z"
+ },
+ {
   "title": "Researcher counts 434 alleged sex crime cases involving police and corrections officers in 2026",
   "source": "Mother Jones",
   "url": "https://www.motherjones.com/politics/2026/12/police-officer-sexual-assault-2026-consent-loophole/",
@@ -34,6 +46,18 @@
   "status": "policy",
   "location": "Australia",
   "added": "2026-12-31T08:34:37Z"
+ },
+ {
+  "title": "Lexington corrections officer arrested on rape and sodomy charges involving a woman held at the Fayette County jail",
+  "source": "WAVE (via WKYT)",
+  "url": "https://www.wdrbwave.com/2026/12/30/lexington-corrections-officer-charged-with-rape-sodomy-inmate/",
+  "date": "2026-12-30",
+  "category": "government",
+  "institution": "Lexington Division of Community Corrections",
+  "summary": "Kentucky State Police arrested Marquise James, a Lexington Division of Community Corrections officer who has since resigned, on rape, sodomy and official misconduct charges tied to alleged encounters with an inmate at the Fayette County Detention Center in November. The division says its internal affairs investigators are cooperating; he has not been convicted.",
+  "status": "charges",
+  "location": "United States, Kentucky",
+  "added": "2027-01-01T02:34:09Z"
  },
  {
   "title": "New Mexico truth commission report says authorities failed to act on abuse claims at Epstein's Zorro Ranch",
@@ -155,6 +179,30 @@
   "status": "charges",
   "location": "United States, Washington",
   "added": "2026-12-31T08:34:37Z"
+ },
+ {
+  "title": "Dialysis nurse who assaulted a dementia patient at Christ Hospital in Cincinnati sentenced to 2.5 years",
+  "source": "WKRC Local 12",
+  "url": "https://local12.com/news/local/nurse-sentenced-hospital-patient-dementia-joseph-ratcliff-christ-cincinnati-gross-sexual-imposition-sexually-assaulting-battery-davita",
+  "date": "2026-12-29",
+  "category": "company",
+  "institution": "DaVita Kidney Care",
+  "summary": "Joseph Ratcliff, a nurse working for DaVita Kidney Care, was sentenced to two and a half years in prison after pleading guilty to sexual battery and gross sexual imposition for assaulting a patient with dementia at Christ Hospital following a procedure.",
+  "status": "conviction",
+  "location": "United States, Ohio",
+  "added": "2027-01-01T02:34:09Z"
+ },
+ {
+  "title": "Former St. Mark's Hospital ICU nurse charged with forcible sexual abuse of two patients",
+  "source": "ABC4 (via Yahoo News)",
+  "url": "https://www.yahoo.com/news/us/articles/icu-nurse-charged-sexual-assault-184212173.html",
+  "date": "2026-12-29",
+  "category": "company",
+  "institution": "St. Mark's Hospital (Salt Lake City)",
+  "summary": "Prosecutors charged former ICU nurse Spencer Whipple with two counts of forcible sexual abuse after a coworker reported him touching a sedated patient and a second patient came forward. The hospital fired him in October; state records show an earlier complaint about his conduct toward coworkers. He is presumed innocent.",
+  "status": "charges",
+  "location": "United States, Utah",
+  "added": "2027-01-01T02:34:09Z"
  },
  {
   "title": "AP: seven years into New Hampshire's youth detention abuse scandal, dozens of claimants have died awaiting resolution",
@@ -4551,7 +4599,7 @@
  },
  {
   "title": "Family sues Floyd County Schools, alleging district handled ex-bus driver's grooming of a student internally",
-  "source": "WKYT",
+  "source": "WAVE (via WKYT)",
   "url": "https://www.wkyt.com/2026/12/02/students-sexual-assault-lawsuit-names-floyd-county-schools-former-bus-driver/",
   "date": "2026-12-02",
   "category": "school",
@@ -12719,7 +12767,7 @@
  },
  {
   "title": "Lawsuit against Massage Envy follows sexual abuse charge against Lexington therapist",
-  "source": "WKYT",
+  "source": "WAVE (via WKYT)",
   "url": "https://www.wkyt.com/2026/04/20/lawsuit-filed-against-lexington-massage-business-after-employee-charged-with-sexual-abuse/",
   "date": "2026-04-20",
   "category": "company",
