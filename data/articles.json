@@ -1,5 +1,30 @@
 [
  {
+  "title": "SNAP says more than 225 clergy and religious leaders were arrested on abuse allegations in 2026",
+  "source": "InfoVaticana",
+  "url": "https://infovaticana.com/en/2027/01/01/snap-puts-the-number-of-clergy-and-religious-leaders-detained-for-abuse-in-2026-at-more-than-225/",
+  "date": "2027-01-01",
+  "category": "religious",
+  "institution": "Religious organizations (multiple denominations)",
+  "summary": "The survivors' group SNAP released a year-end figure from its Arrest Tracker, launched in February, counting clergy and religious leaders from several denominations arrested over abuse allegations. The number is the group's own estimate and has not been independently verified.",
+  "status": "investigation",
+  "location": "United States",
+  "case": "religious-other",
+  "added": "2027-01-02T02:33:29Z"
+ },
+ {
+  "title": "Stuart, Florida youth program staffer arrested on child sexual abuse and online luring charges",
+  "source": "CBS12 (WPEC)",
+  "url": "https://cbs12.com/news/stuart-youth-program-staff-member-arrested-alleged-child-sexual-abuse-snapchat-messages-javin-james-haston-lewd-lascivious-battery-martin-county-sheriffs-office-treasure-coast-florida-crime-news-january-1-2027",
+  "date": "2027-01-01",
+  "category": "company",
+  "institution": "Stuart, Florida youth program (unnamed)",
+  "summary": "The Martin County Sheriff's Office charged a staff member of a local youth program with six counts, including lewd or lascivious battery and soliciting a child by computer, over alleged abuse of a minor connected to his work. He denies the allegations, and investigators say other minors reported receiving unsolicited messages.",
+  "status": "charges",
+  "location": "United States, Florida",
+  "added": "2027-01-02T02:33:29Z"
+ },
+ {
   "title": "North Carolina governor signs HB 308, adding rights for sexual assault survivors and tougher child sex abuse penalties",
   "source": "WCTI 12",
   "url": "https://wcti12.com/news/local/stein-signs-bill-expanding-protections-for-sexual-assault-survivors-children",
@@ -10,6 +35,19 @@
   "status": "legislation",
   "location": "United States, North Carolina",
   "added": "2027-01-01T14:34:30Z"
+ },
+ {
+  "title": "Judge rejects DOJ bid for more time, orders it to answer Epstein survivor's files lawsuit by Jan. 20",
+  "source": "Raw Story",
+  "url": "https://www.rawstory.com/doj-epstein-2678908191/",
+  "date": "2026-12-31",
+  "category": "government",
+  "institution": "U.S. Department of Justice",
+  "summary": "U.S. District Judge Emmet Sullivan cut the department's response window in a survivor's suit over withheld Epstein investigative records from 60 days to 30, citing the Epstein Files Transparency Act II's call for expedited handling. The department had argued the standard deadline should apply.",
+  "status": "lawsuit",
+  "location": "United States, District of Columbia",
+  "case": "epstein",
+  "added": "2027-01-02T02:33:29Z"
  },
  {
   "title": "Canberra Uber driver granted bail on sexual assault and indecency charges involving a passenger",
